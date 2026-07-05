@@ -33,9 +33,9 @@ Both are related, but they should not be collapsed too early.
 
 ## Existing governance pages
 
-- [IssueOps for Governance: A Practical Reference](IssueOps-for-Governance:-A-Practical-Reference.md)
-- [Generic IssueOps - Governance Template](Generic-IssueOps---Governance-Template.md)
-- [IssueOps](IssueOps.md)
+- [IssueOps for Governance: A Practical Reference](IssueOps-for-Governance:-A-Practical-Reference)
+- [Generic IssueOps - Governance Template](Generic-IssueOps---Governance-Template)
+- [IssueOps](IssueOps)
 
 ## How to use this material
 

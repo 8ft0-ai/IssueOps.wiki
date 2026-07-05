@@ -27,20 +27,20 @@ If a reader needs to follow the current process, use the repository documentatio
 
 ## Navigation
 
-- [Project Reports](Project-Reports.md) - status reports and historical summaries.
-- [Stages](Stages.md) - current two-track roadmap and maturity model.
-- [Publication Context: Jira, Humans, and AI Agents](Publication-Context-Jira-Humans-and-AI-Agents.md) - how the article thesis maps to this project.
-- [Research Notes](Research-Notes.md) - interesting references, product signals, and exploratory ideas.
-- [Decision Notes](Decision-Notes.md) - project decisions and their rationale.
-- [Governance Appendix](Governance-Appendix.md) - broader IssueOps governance material and caveats.
+- [Project Reports](Project-Reports) - status reports and historical summaries.
+- [Stages](Stages) - current two-track roadmap and maturity model.
+- [Publication Context: Jira, Humans, and AI Agents](Publication-Context-Jira-Humans-and-AI-Agents) - how the article thesis maps to this project.
+- [Research Notes](Research-Notes) - interesting references, product signals, and exploratory ideas.
+- [Decision Notes](Decision-Notes) - project decisions and their rationale.
+- [Governance Appendix](Governance-Appendix) - broader IssueOps governance material and caveats.
 
 ## Existing background pages
 
-- [IssueOps](IssueOps.md) - general IssueOps background and agentic workflow framing.
-- [Agentic IssueOps](Agentic-IssueOps.md) - early design argument for manual, contract-bound agentic coding.
-- [IssueOps Project Report 01](IssueOps-Project-Report-01.md) - Stage 1 baseline project report.
-- [IssueOps for Governance: A Practical Reference](IssueOps-for-Governance:-A-Practical-Reference.md) - broader governance reference.
-- [Generic IssueOps - Governance Template](Generic-IssueOps---Governance-Template.md) - broad template material retained as research/background.
+- [IssueOps](IssueOps) - general IssueOps background and agentic workflow framing.
+- [Agentic IssueOps](Agentic-IssueOps) - early design argument for manual, contract-bound agentic coding.
+- [IssueOps Project Report 01](IssueOps-Project-Report-01) - Stage 1 baseline project report.
+- [IssueOps for Governance: A Practical Reference](IssueOps-for-Governance:-A-Practical-Reference) - broader governance reference.
+- [Generic IssueOps - Governance Template](Generic-IssueOps---Governance-Template) - broad template material retained as research/background.
 
 ## Current baseline
 

@@ -6,7 +6,7 @@ They are project memory. They may include stale assumptions from the time they w
 
 ## Reports
 
-- [IssueOps Project Report 01](IssueOps-Project-Report-01.md) - Stage 1 manual execution-contract baseline.
+- [IssueOps Project Report 01](IssueOps-Project-Report-01) - Stage 1 manual execution-contract baseline.
 
 ## Report conventions
 

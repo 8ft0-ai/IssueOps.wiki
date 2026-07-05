@@ -40,8 +40,8 @@ Consequences:
 
 Related pages:
 
-- [IssueOps Project Report 01](IssueOps-Project-Report-01.md)
-- [Stages](Stages.md)
+- [IssueOps Project Report 01](IssueOps-Project-Report-01)
+- [Stages](Stages)
 
 ## Decision: Issue as execution contract
 
@@ -66,8 +66,8 @@ Consequences:
 
 Related pages:
 
-- [Publication Context: Jira, Humans, and AI Agents](Publication-Context-Jira-Humans-and-AI-Agents.md)
-- [Agentic IssueOps](Agentic-IssueOps.md)
+- [Publication Context: Jira, Humans, and AI Agents](Publication-Context-Jira-Humans-and-AI-Agents)
+- [Agentic IssueOps](Agentic-IssueOps)
 
 ## Decision: Pull request as evidence pack
 
@@ -91,7 +91,7 @@ Consequences:
 
 Related pages:
 
-- [IssueOps Project Report 01](IssueOps-Project-Report-01.md)
+- [IssueOps Project Report 01](IssueOps-Project-Report-01)
 
 ## Decision: Wiki as memory, MkDocs as canonical docs
 
@@ -116,9 +116,9 @@ Consequences:
 
 Related pages:
 
-- [Home](Home.md)
-- [Stages](Stages.md)
-- [Research Notes](Research-Notes.md)
+- [Home](Home)
+- [Stages](Stages)
+- [Research Notes](Research-Notes)
 
 ## Decision: Safe tool-operation check as its own control
 
@@ -142,7 +142,7 @@ Consequences:
 
 Related pages:
 
-- [IssueOps Project Report 01](IssueOps-Project-Report-01.md)
+- [IssueOps Project Report 01](IssueOps-Project-Report-01)
 
 ## Decision: Jira remains planning system, not agent execution substrate
 
@@ -172,5 +172,5 @@ Consequences:
 
 Related pages:
 
-- [Publication Context: Jira, Humans, and AI Agents](Publication-Context-Jira-Humans-and-AI-Agents.md)
-- [Research Notes](Research-Notes.md)
+- [Publication Context: Jira, Humans, and AI Agents](Publication-Context-Jira-Humans-and-AI-Agents)
+- [Research Notes](Research-Notes)
