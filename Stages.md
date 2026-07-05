@@ -1,138 +1,153 @@
-I would treat the merge as the end of the **foundation** and the beginning of **dogfooding**.
+# Stages and Tracks
 
-The next mistake would be to rush into a GitHub Action that triggers Codex. We have not yet proven the manual contract loop end-to-end with the new artefacts. The next stage should make the process real, visible and slightly more disciplined, without making it automated too early.
+The project now has two active documentation tracks.
 
-## Recommended next step: Stage 1.1 — Dogfood the contract loop
+Track 1 is the canonical documentation track: a MkDocs / GitHub Pages site built from repository docs. Track 2 is this wiki: project memory, research notes, article context, decision notes, and broader governance background.
 
-Before Stage 2, create one small issue using the new model and take it through the full manual flow.
+The split is intentional. The project needs one stable surface that tells people what to follow today, and one working surface that preserves how the thinking is evolving.
 
-The goal is not to add capability. The goal is to prove the operating model:
+## Track 1: Canonical Docs Site
+
+GitHub issue #19 owns the first MkDocs / GitHub Pages task:
+
+```text
+Stage 2.1: Publish canonical documentation with MkDocs and GitHub Pages
+```
+
+The docs site should contain the stable, public guidance:
+
+- project thesis;
+- current workflow;
+- execution-contract issue model;
+- pull request evidence-pack model;
+- contract verification;
+- safe tool-operation protocol;
+- label model;
+- examples;
+- release notes;
+- roadmap.
+
+The docs site should be treated as the source of truth for current practice. It should avoid speculative material unless that material is clearly labelled as roadmap or future work.
+
+## Track 2: Wiki Project Memory
+
+The wiki should contain supporting material:
+
+- project reports;
+- decision notes;
+- article and publication context;
+- research notes;
+- broader IssueOps governance references;
+- product ideas that may guide later stages;
+- historical notes about why decisions were made.
+
+The wiki can be more exploratory than the docs site. It can preserve rejected ideas, stale assumptions, product questions, and lessons from incidents. That material is useful, but it should not be mistaken for current operating guidance.
+
+## Completed Baseline
+
+Stage 1 established the manual execution-contract baseline.
+
+The Stage 1 loop is:
 
 ```text
 Issue = execution contract
 Readiness check = contract check
 Implementation plan = proposed execution path
+Tool-operation check = safe actuation gate
 Codex = contract-bound implementer
+Validation check = evidence hygiene
 Pull request = evidence pack
 Human review = contract verification
-Merge = approval decision
+Merge = human approval decision
 ```
 
-A good next issue could be:
-
-> Stage 1.1: Dogfood the execution-contract workflow
-
-Scope could include:
-
-* create the documented labels in GitHub;
-* use the new issue form or equivalent issue body;
-* add a small `docs/examples/` example showing a good execution contract;
-* add a small `docs/reviews/` or `docs/examples/contract-verification.md` example;
-* update the workflow only if the dogfood run exposes a gap.
-
-This would let others see the first real use of the model after the foundation merge.
-
-## Why not automate yet?
-
-Because automation will harden whatever assumptions we currently have. If the issue form, labels, PR template or review language are still slightly wrong, automation will make those flaws more expensive to change.
-
-At this point, the highest-value learning is:
-
-* Does the issue form produce useful contracts?
-* Does the readiness step add value or feel ceremonial?
-* Does Codex have enough context to implement without guessing?
-* Does the PR template create a useful evidence pack?
-* Does the contract verification section help the reviewer make a better decision?
-
-Once we have one or two examples, we will know which parts are worth automating.
-
-## The next few iterations I would suggest
-
-### Stage 1.1 — Dogfood and tighten
-
-Use the process manually on a small repository change.
-
-Likely work:
-
-* create the documented labels;
-* add one or two example contracts;
-* add one example PR evidence pack;
-* refine wording if any part feels unclear.
-
-This is about learning from the first real run.
-
-### Stage 1.2 — Add lightweight validation
-
-Still manual-first, but add simple repository checks if useful.
-
-Possible scope:
-
-* Markdown formatting check;
-* YAML validation for issue forms;
-* link check for internal docs;
-* possibly a small script-free GitHub checklist in the PR template.
-
-I would keep this modest. The validation should support the evidence pack, not become the main story.
-
-### Stage 2 — Agent-ready repository
-
-This is where we make the repo easier for Codex to work in.
-
-Possible scope:
-
-* strengthen `AGENTS.md`;
-* add a `docs/codex-operating-model.md`;
-* define how Codex should produce a plan;
-* define how Codex should report assumptions;
-* define what “stop and ask” means when a contract is unclear;
-* add examples of good and bad contracts.
-
-This is still not automatic execution. It makes the repository agent-ready.
-
-### Stage 3 — Semi-automated gates
-
-Only after the manual model works, add small gates.
-
-Examples:
-
-* require PRs to link an issue;
-* check that issue forms include required sections;
-* validate YAML and Markdown;
-* warn if PR body is missing evidence-pack sections;
-* check that labels follow the documented taxonomy.
-
-This would be the first meaningful automation, but it should enforce hygiene, not run Codex.
-
-### Stage 4 — Codex-triggered implementation
-
-Only then would I introduce a label or command such as:
+The `v0.1.0` tag exists at:
 
 ```text
-/plan
+57080cca5dfd5e8704bfecec023dea239ad7f42a
+```
+
+## Next Maturity Stages
+
+### Stage 2: Agent-ready repository model
+
+Make the repository easier for Codex and other agents to operate in safely.
+
+Possible scope:
+
+- strengthen agent task bootstrap guidance;
+- define how agents should read repository context before implementation;
+- document how implementation plans should be posted and reviewed;
+- clarify what agents should do when a contract is unclear;
+- add examples of good and bad execution contracts;
+- decide which validation checks are worth automating later.
+
+This stage should still avoid automatic agent execution.
+
+### Stage 3: Lightweight automated checks
+
+Add small checks that enforce hygiene without replacing human judgement.
+
+Possible scope:
+
+- require pull requests to link an issue;
+- check that PR bodies include evidence-pack sections;
+- validate issue-form YAML and docs navigation;
+- warn when validation evidence is missing;
+- check label names against the documented taxonomy.
+
+The goal is to support the manual process, not to run Codex automatically.
+
+### Stage 4: Controlled agent-triggered implementation
+
+Introduce tightly controlled triggers only after the manual and documentation models are stable.
+
+Possible trigger forms:
+
+```text
 /codex plan
 /codex implement
-```
-
-or a label like:
-
-```text
 contract/ready
 ```
 
-At that point, the agent trigger has a mature contract to work from.
+Controls needed before this stage:
 
-## My recommendation
+- permission checks;
+- branch-only execution;
+- no direct merge;
+- clear status reporting;
+- explicit human review;
+- safe tool-operation boundaries;
+- failure and cancellation behaviour.
 
-The next issue should be small and process-focused:
+### Stage 5: Stronger governance
 
-> **Stage 1.1: Dogfood the execution-contract workflow**
+Add higher-confidence controls once the workflow is proven.
 
-Acceptance criteria should be something like:
+Possible scope:
 
-* documented labels exist or are explicitly confirmed as manual-only;
-* at least one example execution contract is added;
-* at least one example contract-verification review is added;
-* the docs are updated only where the dogfood run reveals ambiguity;
-* no automation is introduced.
+- required status checks;
+- CODEOWNERS;
+- security scanning;
+- change-size warnings;
+- stricter evidence requirements;
+- release and deployment governance;
+- audit-oriented reporting.
 
-That gives the repository a visible second step and avoids making Stage 2 theoretical.
+## What Not To Do Next
+
+Do not jump directly to automatic Codex execution or auto-merge.
+
+The useful progression is:
+
+```text
+manual baseline
+-> canonical docs
+-> wiki memory and research
+-> agent-ready structure
+-> lightweight automated checks
+-> controlled agent execution
+-> stronger governance
+```
+
+Automation should support a proven contract model. It should not define the model prematurely.

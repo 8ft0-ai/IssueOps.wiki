@@ -18,9 +18,21 @@ Over the course of the work so far, the repository has gained the following foun
 * a safe tool-operation protocol;
 * lightweight validation guidance;
 * Stage 1 release notes;
-* a release recommendation for `v0.1.0`.
+* the `v0.1.0` Stage 1 baseline tag.
 
-The repository is now ready for its first baseline release: `v0.1.0`, titled **Stage 1: Manual Execution-Contract IssueOps**. The release has not been created through the connector because the available GitHub connector actions did not expose a safe tag or GitHub Release creation operation.
+The repository now has its first baseline tag: `v0.1.0`, titled **Stage 1: Manual Execution-Contract IssueOps**. The tag points at merge commit `57080cca5dfd5e8704bfecec023dea239ad7f42a`.
+
+## Current status note
+
+As of July 5, 2026, this report should be read as the Stage 1 baseline project record. Some sections below preserve the release-readiness framing from before the tag was created. The current status is:
+
+```text
+v0.1.0 exists
+tag target: 57080cca5dfd5e8704bfecec023dea239ad7f42a
+baseline: Stage 1 manual execution-contract IssueOps
+```
+
+If a separate GitHub Release object is created later, that should be recorded in a follow-up report or release note.
 
 ## Repository context
 
@@ -240,9 +252,9 @@ PR #18 — Stage 1.4: Prepare Stage 1 baseline release
 
 PR #18 is confirmed merged.
 
-## Current release readiness
+## Current release status
 
-The repository is ready to tag:
+The repository has been tagged:
 
 ```text
 v0.1.0
@@ -254,18 +266,9 @@ Recommended release title:
 Stage 1: Manual Execution-Contract IssueOps
 ```
 
-The release notes already exist in the repository and state that, after the Stage 1.4 release-prep pull request is merged, the repository is ready to tag `v0.1.0` as the first manual execution-contract IssueOps baseline.
+The release notes already exist in the repository. They were written as release-prep notes for tagging `v0.1.0` as the first manual execution-contract IssueOps baseline; the tag now exists at the Stage 1.4 merge commit.
 
-The release is ready from a process and documentation perspective. The only reason the release has not yet been created is tooling: the available GitHub connector did not expose a safe tag-creation or GitHub Release creation operation. The available ref operations could create or move branches, but not safely create a release tag. For that reason, the release should be created manually through GitHub or locally with Git.
-
-Suggested local commands:
-
-```bash
-git checkout main
-git pull origin main
-git tag -a v0.1.0 57080cca5dfd5e8704bfecec023dea239ad7f42a -m "Stage 1: Manual Execution-Contract IssueOps"
-git push origin v0.1.0
-```
+The tag now exists locally at the Stage 1.4 merge commit. If a GitHub Release object is also desired, it should be created as a separate explicit release action.
 
 The merge commit from PR #18 is:
 
@@ -386,7 +389,7 @@ There are several caveats worth recording.
 
 First, the repository contains some accidental closed dummy issues from earlier tool-operation failures. They are closed as not planned and should be treated as historical noise. They are also the reason the safe tool-operation protocol exists.
 
-Second, the release has not yet been created because the connector did not expose safe tag or GitHub Release creation operations. This is consistent with the safe tool-operation protocol: we should not misuse branch/ref operations to fake a release tag.
+Second, the Stage 1 baseline tag now exists as `v0.1.0`. A separate GitHub Release object may still need to be created explicitly if the project wants a published release page. The earlier connector limitation remains useful process context: we should not misuse branch/ref operations to fake a release tag.
 
 Third, the Stage 1 baseline is documentation and process only. There is no enforcement yet. Labels are documented as manual markers, not created or enforced as automation. GitHub Actions are not present. Branch protection is not configured as part of this stage.
 
@@ -408,25 +411,21 @@ That point of view is now reflected across the README, workflow documentation, a
 
 ## Immediate next step
 
-Create the `v0.1.0` tag and GitHub Release manually.
+Publish or link the canonical documentation surface.
 
-Recommended tag:
-
-```text
-v0.1.0
-```
-
-Recommended release title:
+The next documentation track is:
 
 ```text
-Stage 1: Manual Execution-Contract IssueOps
+Stage 2.1: Publish canonical documentation with MkDocs and GitHub Pages
 ```
 
-The release body can use the contents of `docs/releases/stage-1.md`.
+That work is tracked by GitHub issue #19. It should make the repository docs / GitHub Pages site the canonical public documentation surface, while this wiki remains project memory, research, publication context and broader background.
+
+If a separate GitHub Release object for `v0.1.0` has not been created, it can still be created later using the contents of `docs/releases/stage-1.md`.
 
 ## Next project stage
 
-After the release, the next major phase should probably be:
+After the canonical documentation track, the next major repository phase should probably be:
 
 ```text
 Stage 2: Agent-ready repository model
@@ -461,8 +460,8 @@ Manual baseline
 
 ## Final recommendation
 
-Release `v0.1.0`.
+Treat `v0.1.0` as the completed Stage 1 baseline and proceed with the two documentation tracks.
 
-The repository is ready to mark Stage 1 complete as a manual execution-contract IssueOps baseline. The release should clearly state that it is not an automation release. It is the first stable baseline for how agentic coding work should be described, executed, evidenced and reviewed in this repository.
+The repository is ready to use Stage 1 as the manual execution-contract IssueOps baseline. Any release or docs page should clearly state that it is not an automation release. It is the first stable baseline for how agentic coding work should be described, executed, evidenced and reviewed in this repository.
 
-I’d use this as the project record, and then create a shorter release announcement from it after `v0.1.0` is tagged.
+Use this report as the project record. Use the MkDocs / GitHub Pages track for canonical public documentation. Use the wiki for project memory, research notes, publication context and broader governance background.
