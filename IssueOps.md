@@ -50,7 +50,10 @@ GitHub Actions supports issue-related triggers such as `issues` and `issue_comme
 
 A typical IssueOps workflow has four parts.
 
-First, there is the **interface**: an issue template, a comment command, a label, a checkbox, a project field or a PR comment. Second, there is the **parser and validator**: code that checks whether the request is well formed and whether the person is allowed to ask for it. Third, there is the **executor**: GitHub Actions, a GitHub App, Probot app, internal service, deployment pipeline or agent runner. Fourth, there is the **feedback loop**: the automation comments back with status, errors, links, logs, approvals required and final outcome.
+1. The **interface**: an issue template, a comment command, a label, a checkbox, a project field or a PR comment. 
+2. The **parser and validator**: code that checks whether the request is well formed and whether the person is allowed to ask for it. 
+3. The **executor**: GitHub Actions, a GitHub App, Probot app, internal service, deployment pipeline or agent runner. 
+4. The **feedback loop**: the automation comments back with status, errors, links, logs, approvals required and final outcome.
 
 For slash-command style workflows, tools such as Probot are often used. Probot’s command extension treats lines beginning with `/` in issue or PR comments as commands, allowing comments like `/label in-progress` to drive app behaviour. ([Probot][4])
 
